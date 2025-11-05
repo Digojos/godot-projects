@@ -1,0 +1,31 @@
+[gd_scene load_steps=3 format=3 uid="uid://c0a81pwhrtus6"]
+
+[ext_resource type="Script" path="res://main.gd" id="1_t5a0t"]
+[ext_resource type="PackedScene" uid="uid://cmhvq1sqe0ulq" path="res://player.tscn" id="2_iy3ga"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_t5a0t")
+
+[node name="Background" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.529412, 0.807843, 0.921569, 1)
+
+[node name="Player" parent="." instance=ExtResource("2_iy3ga")]
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="ScoreLabel" type="Label" parent="UI"]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_top = 50.0
+offset_right = 20.0
+offset_bottom = 117.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 48
+text = "0"

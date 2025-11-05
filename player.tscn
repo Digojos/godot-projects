@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://cmhvq1sqe0ulq"]
+
+[ext_resource type="Script" path="res://Player.gd" id="1_worpg"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_amhum"]
+size = Vector2(32, 32)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_f2wmt"]
+radius = 16.0
+
+[node name="Player" type="CharacterBody2D"]
+script = ExtResource("1_worpg")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = SubResource("PlaceholderTexture2D_amhum")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_f2wmt")
+
+[node name="Node2D" type="Node2D" parent="."]
